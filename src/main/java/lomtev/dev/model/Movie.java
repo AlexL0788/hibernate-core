@@ -9,10 +9,13 @@ public class Movie {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Column(name = "title")
     private String title;
 
+    @Column(name = "genre")
     private String genre;
 
+    @Column(name = "release_year")
     private String releaseYear;
 
     public Movie() {
